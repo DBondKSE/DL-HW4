@@ -1,0 +1,6 @@
+### Claude Code Opus 5.5, no links available:
+Responsible for:
+- Copying the similar parts from HW3 (Part 1-2)
+- Setting up Colab/Kaggle environments, managing tests, retreiving and organizing results, images, scores etc.
+- Automating training cycles
+- Building templates for Parts 3-4 and Readme based on previous assingments. 

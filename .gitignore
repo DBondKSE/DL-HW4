@@ -1,0 +1,12 @@
+data/
+.venv/
+wandb/
+checkpoints/
+outputs/
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

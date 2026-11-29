@@ -1,0 +1,4 @@
+,"AUC, XLM-R","AUC, BiGRU (HW3)"
+news sentences,0.9685308151093439,0.99
+pseudo-posts,0.9488489065606363,0.97
+"pseudo-posts, flattened",0.9354602385685884,
